@@ -66,7 +66,7 @@ namespace ChimeraTK {
           registerPathName, elementsOffset, convertFlagsFromPython(accessModeFlags));
       pyAcc.setTE(acc);
     });
-    storeCookedType(pyAcc);
+    storeCookedType(pyAcc, registerPathName);
     return pyAcc;
   }
 
@@ -79,7 +79,7 @@ namespace ChimeraTK {
           registerPathName, numberOfElements, elementsOffset, convertFlagsFromPython(accessModeFlags));
       pyAcc.setTE(acc);
     });
-    storeCookedType(pyAcc);
+    storeCookedType(pyAcc, registerPathName);
     return pyAcc;
   }
 
@@ -92,7 +92,7 @@ namespace ChimeraTK {
           registerPathName, numberOfElements, elementsOffset, convertFlagsFromPython(accessModeFlags));
       pyAcc.setTE(acc);
     });
-    storeCookedType(pyAcc);
+    storeCookedType(pyAcc, registerPathName);
     return pyAcc;
   }
 

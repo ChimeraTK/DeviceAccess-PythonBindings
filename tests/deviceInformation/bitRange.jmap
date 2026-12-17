@@ -1,0 +1,31 @@
+{
+  "mapFormatVersion": "1.0",
+  "metadata": {},
+  "interruptHandler": {},
+  "addressSpace": {
+    "SCALAR_PARENT": {
+      "address": {"type": "DMA", "offset": "0x0000"},
+      "numberOfElements": 1,
+      "bytesPerElement": 4,
+      "representation": {"type": "fixedPoint", "width": 32, "fractionalBits": 0, "isSigned": false}
+    },
+    "SCALAR_BITS": {
+      "address": {"type": "DMA", "offset": "0x0000"},
+      "numberOfElements": 1,
+      "bytesPerElement": 4,
+      "representation": {"type": "fixedPoint", "width": 8, "fractionalBits": 4, "isSigned": true, "bitShift": 8}
+    },
+    "ONE_D_PARENT": {
+      "address": {"type": "DMA", "offset": "0x0010"},
+      "numberOfElements": 2,
+      "bytesPerElement": 4,
+      "representation": {"type": "fixedPoint", "width": 32, "fractionalBits": 0, "isSigned": false}
+    },
+    "ONE_D_BITS": {
+      "address": {"type": "DMA", "offset": "0x0010"},
+      "numberOfElements": 2,
+      "bytesPerElement": 4,
+      "representation": {"type": "fixedPoint", "width": 8, "fractionalBits": 4, "isSigned": true, "bitShift": 8}
+    }
+  }
+}

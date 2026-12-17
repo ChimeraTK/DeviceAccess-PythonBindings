@@ -59,8 +59,7 @@ namespace ChimeraTK {
 
    private:
     template<typename PyAccessorType>
-    void storeCookedType(PyAccessorType& pyAcc) {
-      auto registerPathName = pyAcc.getName();
+    void storeCookedType(PyAccessorType& pyAcc, const std::string& registerPathName) {
       auto ri = _device.getRegisterCatalogue().getRegister(registerPathName);
       pyAcc._cookedType = ri.getDataDescriptor().minimumDataType();
     }
